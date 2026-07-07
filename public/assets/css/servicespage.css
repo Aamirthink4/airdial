@@ -1,0 +1,163 @@
+/* Laravel starts */
+.image-bg {
+    /*background:  linear-gradient(rgba(19, 0, 0, 0.836), rgba(12, 12, 12, 0.753)), url("../img/and.jpg"); */
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 100%;
+  }
+/* Laravel end */
+
+/* React starts */
+
+.bghire{
+    background: linear-gradient(rgba(255, 255, 255, .05), rgba(197, 209, 201, 0.5));
+  }
+.image-bg2 {
+    background: linear-gradient(rgba(19, 0, 0, 0.836), rgba(12, 12, 12, 0.753)), url("../img/android.avif");
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 100%;
+  }
+/* React ends */
+
+/* Wordpress starts */
+
+@keyframes ani {
+    0% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(164px);
+    }
+  }
+@media (min-width:1024px){
+  .vertical-l{
+      border-left: 6px solid rgba(192, 188, 188, 0.822);
+      height: 250px;
+      position: absolute;
+      margin-top: 80px;
+      margin-left: 30px;
+  } 
+  .padding-left120{
+    padding-left: 120px;
+  }
+}
+.padding-t{
+  padding-top: 70px !important;
+}
+@media (min-width:1025px){
+              .padding-left20px{
+                  padding-left: 20px;
+              }
+          }
+          @media (min-width:425px){
+              .padding10pxsm{
+                  padding: 10px !important;
+              }
+          }
+          @media (min-width:375px){
+              .padding10pxsm{
+                  padding-left: 20px !important;
+              }
+          }
+
+/* Wordpress ends */
+
+
+/* PHP starts */
+.bg-head{
+    background: #c9d8e5;
+  }
+/* PHP ends */
+
+/* Node starts */
+.height370px{
+    height: 370px ;
+  }
+  @media (max-width:425px){
+              .margintp{
+                margin-bottom: 170px;
+              }
+            }
+  @keyframes ani {
+          0% {
+            transform: translateX(0);
+          }
+          50% {
+            transform: translateX(164px);
+          }
+        }
+/* Node ends */
+
+/* Android starts */
+.image-bg3 {
+    background: linear-gradient(
+        rgba(19, 0, 0, 0.836),
+        rgba(12, 12, 12, 0.753)
+      ),
+      url(images/android.avif);
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 100%;
+  }
+.height370px{
+    height: 370px ;
+  }
+
+@media (max-width:425px){
+    .margintp{
+      margin-bottom: 170px;
+    }
+  }
+
+/* Android ends */
+
+/* iOS starts */
+.height370px{
+    height: 370px ;
+  }
+  @media (max-width:425px){
+              .margintp{
+                margin-bottom: 170px;
+              }
+            }
+  @keyframes ani {
+          0% {
+            transform: translateX(0);
+          }
+          50% {
+            transform: translateX(164px);
+          }
+        }
+/* iOS ends */
+
+/* Hybrid starts */
+.height370px{
+    height: 370px ;
+  }
+  @media (max-width:425px){
+              .margintp{
+                margin-bottom: 170px;
+              }
+            }
+            
+/* Hybrid ends */
+
+
+
+  <!-- Industries That We Work With -->
+  .icon {
+    font-size: 30px;
+    color: #4044ee; /* Icon color */
+  }
+  .industry-title, .company-title {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+  .carousel-item {
+    padding: 20px 0;
+  }
+  .grid-col {
+    text-align: center;
+    padding: 20px 10px;
+  }

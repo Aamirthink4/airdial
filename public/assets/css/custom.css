@@ -1,0 +1,521 @@
+body{
+overflow-x: hidden;
+}
+body p{
+text-align:justify;
+}
+
+
+[data-bs-theme=dark] .bg-secondary, [data-bs-theme=dark] .card.bg-light{
+    background-color: rgb(100 102 241 / 13%) !important;
+}
+
+.nav-link{
+    color: #060606;
+    font-weight: bold;
+}
+
+.navbar.navbar-stuck {
+    background-color: #ffffffd6;
+}
+
+[data-bs-theme=dark] .form-label, [data-bs-theme=dark] .col-form-label{
+    color: #060606;
+}
+
+[data-bs-theme=dark] .form-control:not([data-bs-theme=light]), [data-bs-theme=dark] .form-select:not([data-bs-theme=light]) {
+    color: rgb(0 0 0 / 70%);
+    background-color: rgb(0 0 0 / 2%);
+    border-color: rgb(0 0 0 / 18%);
+}
+
+.bg-grey{
+    background-color: rgb(0 0 0 / 7%) !important;
+}
+
+.title-4{
+    color:#0d0404;
+    font-weight:700;
+    font-size:1.2rem;
+    line-height:32px;
+    margin-bottom:12px
+}
+
+.address-p{
+    font-size: 13px;
+    line-height: 26px;
+    color: black;
+    font-family: GorditaRegular, sans-serif;
+}
+
+/* Cursor Dot */
+.cursor-dot,
+.cursor-dot-outline {
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #6466f1;
+}
+/* color option 52a3b6 */
+/* background-color: rgba(125, 186, 200, 0.5); */
+
+.cursor-dot-outline {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #6466f1;
+}
+
+
+/* Industries we are */
+.industries-we-serve {
+    width: 100%;
+    padding: 60px 0;
+    position: relative;
+}
+.industries-we-serve .bdr-btm {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: 0;
+}
+.industries-we-serve-gride {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    grid-gap: 34px;
+    justify-content: center;
+}
+.industries-we-serve-box {
+    width: 200px;
+    height: 108px;
+    /* border-radius: 10px; */
+    background: #f6f6f6;
+    transition: 0.3s;
+    /* border-right: 17px solid #ebebeb;
+    border-bottom: 1px solid #ebebeb;
+    border-left: 1px solid #ebebeb;
+    border-top: 1px solid #ebebeb; */
+    /* box-shadow: 2px 2px 8px 3px #00000059; */
+}
+.industries-we-serve-box:hover {
+    border-color: #6466f1;
+    border-bottom: 1px solid #6466f1;
+    border-left: 1px solid #6466f1;
+    border-top: 1px solid #6466f1;
+    border-right: 17px solid #6466f1;
+    box-shadow: 2px 2px 8px 3px #00000059;
+    
+}
+@media only screen and (min-width: 1601px) {
+    .industries-we-serve-box {
+        width: 17.8%;
+    }
+}
+.industries-we-serve-box a {
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    padding: 18px;
+    position: relative;
+    padding-left: 77px;
+    font-size: 14px;
+    line-height: 20px;
+    height: 100%;
+    color: #2e2e2e;
+    font-family: GorditaRegular, sans-serif;
+}
+.industries-we-serve-box:hover a {
+    color: #6466f1;
+}
+.industries-we-serve-box span {
+    background: url("../img/sprite.png") no-repeat;
+    width: 60px;
+    height: 62px;
+    display: inline-block;
+    position: absolute;
+    left: 10px;
+}
+.more-link {
+    border: 1px solid #83a0ff;
+    width: 17%;
+    height: 108px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+@media only screen and (min-width: 1601px) {
+    .more-link {
+        width: 17.8%;
+    }
+    .industries-we-serve-box a {
+        padding-left: 88px;
+    }
+    .industries-we-serve-box span {
+        left: 17px;
+    }
+}
+.more-link:hover {
+    border-color: #22aad0;
+    box-shadow: 2px 2px 15px 0 rgb(135 135 135 / 40%);
+}
+.more-link .r-mlink {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 30px;
+    font-size: 18px;
+    height: 100%;
+    font-family: GorditaRegular, sans-serif;
+    transition: 0.3s;
+}
+.more-link:hover .r-mlink {
+    color: #22aad0;
+    letter-spacing: 2px;
+}
+.more-link .r-mlink:after {
+    left: 98px;
+    right: auto;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+}
+.more-link:hover .r-mlink:after {
+    left: 110px;
+}
+.gaming {
+    background-position: -8px -7px !important;
+}
+.sports-fitness {
+    background-position: -7px -91px !important;
+}
+.food {
+    background-position: -12px -172px !important;
+}
+.healthcare {
+    background-position: -8px -256px !important;
+}
+.c-commerce {
+    background-position: -8px -345px !important;
+}
+.events-exhibition {
+    background-position: -5px -433px !important;
+}
+.consumer-goods {
+    background-position: -3px -521px !important;
+}
+.entertainment-media {
+    background-position: -8px -609px !important;
+}
+.travel {
+    background-position: -8px -685px !important;
+}
+.banking-finance {
+    background-position: -115px -6px !important;
+}
+.automotive {
+    background-position: -119px -87px !important;
+    width: 64px !important;
+}
+.education {
+    background-position: -111px -167px !important;
+}
+.manufacturing {
+    background-position: -111px -257px !important;
+    height: 65px !important;
+}
+.fashion {
+    background-position: -119px -350px !important;
+}
+
+/* Technology stacks */
+.technology-stack-gride {
+    display: flex;
+    flex-wrap: wrap;
+    grid-gap: 26px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.technology-stack-box {
+    background: #f2f1f1;
+    box-shadow: 0 3px 30px #acacac29;
+    border-radius: 99999px;
+    width: 142px;
+    height: 142px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.technology-stack-box span {
+    background: url("../img/sprite.png") no-repeat;
+    display: block;
+}
+span.aws-tech {
+    background-position: -334px -8px;
+    width: 80px;
+    height: 48px;
+}
+span.ios-tech {
+    background-position: -335px -87px;
+    width: 80px;
+    height: 45px;
+}
+span.android-tech {
+    background-position: -335px -165px;
+    width: 127px;
+    height: 19px;
+}
+span.flutter-tech {
+    background-position: -335px -216px;
+    width: 54px;
+    height: 66px;
+}
+span.angular-tech {
+    background-position: -335px -313px;
+    width: 124px;
+    height: 34px;
+}
+span.reactjs-tech {
+    background-position: -335px -379px;
+    width: 60px;
+    height: 75px;
+}
+span.blazar-tech {
+    background-position: -333px -483px;
+    width: 127px;
+    height: 46px;
+}
+span.node-tech {
+    background-position: -335px -559px;
+    width: 119px;
+    height: 66px;
+}
+span.java-tech {
+    background-position: -335px -655px;
+    width: 49px;
+    height: 91px;
+}
+span.php-tech {
+    background-position: -475px -9px;
+    width: 60px;
+    height: 29px;
+}
+span.shopify-tech {
+    background-position: -443px -393px;
+    width: 132px;
+    height: 37px;
+    margin-bottom: 6px;
+}
+span.mysql-tech {
+    background-position: -476px -69px;
+    width: 99px;
+    height: 52px;
+}
+span.python-tech {
+    background-position: -475px -152px;
+    width: 60px;
+    height: 70px;
+}
+
+
+/*--------------------------------------------------------------
+# Font & Color Variables
+# Help: https://bootstrapmade.com/color-system/
+--------------------------------------------------------------*/
+/* Fonts */
+:root {
+    --default-font: "Roboto",  system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --heading-font: "Montserrat",  sans-serif;
+    --nav-font: "Open Sans",  sans-serif;
+  }
+  
+  /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
+  :root { 
+    --background-color: #ffffff; /* Background color for the entire website, including individual sections */
+    --default-color: #444444; /* Default color used for the majority of the text content across the entire website */
+    --heading-color: #222222; /* Color for headings, subheadings and title throughout the website */
+    --accent-color: #106eea; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+    --surface-color: #ffffff; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+    --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+  }
+  
+  /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
+  :root {
+    --nav-color: #222222;  /* The default color of the main navmenu links */
+    --nav-hover-color: #106eea; /* Applied to main navmenu links when they are hovered over or active */
+    --nav-mobile-background-color: #ffffff; /* Used as the background color for mobile navigation menu */
+    --nav-dropdown-background-color: #ffffff; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
+    --nav-dropdown-color: #222222; /* Used for navigation links of the dropdown items in the navigation menu. */
+    --nav-dropdown-hover-color: #106eea; /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
+  }
+  
+  /* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
+  
+  .light-background {
+    --background-color: #f5f9ff;
+    --surface-color: #ffffff;
+  }
+  
+  .dark-background {
+    --background-color: #060606;
+    --default-color: #ffffff;
+    --heading-color: #ffffff;
+    --surface-color: #252525;
+    --contrast-color: #ffffff;
+  }
+
+/*--------------------------------------------------------------
+# Hero Section
+--------------------------------------------------------------*/
+.hero {
+    width: 100%;
+    min-height: 75vh;
+    position: relative;
+    padding: 60px 0;
+    display: flex;
+    align-items: center;
+    background: url("../img/hero-bg.jpg") top left;
+    background-size: cover;
+  }
+  
+  .hero:before {
+    content: "";
+    background: color-mix(in srgb, var(--background-color), transparent 30%);
+    position: absolute;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  
+  .hero .container {
+    position: relative;
+  }
+  
+  .hero h1 {
+    margin: 0;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 56px;
+  }
+  
+  .hero h1 span {
+    color: var(--accent-color);
+  }
+  
+  .hero p {
+    color: color-mix(in srgb, var(--default-color), transparent 30%);
+    margin: 5px 0 30px 0;
+    font-size: 20px;
+    font-weight: 400;
+  }
+  
+  .hero .btn-get-started {
+    color: var(--contrast-color);
+    background: var(--accent-color);
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 1px;
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 4px;
+    transition: 0.5s;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+  }
+  
+  .hero .btn-get-started:hover {
+    color: var(--contrast-color);
+    background: color-mix(in srgb, var(--accent-color), transparent 15%);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+  }
+  
+  .hero .btn-watch-video {
+    font-size: 16px;
+    transition: 0.5s;
+    margin-left: 25px;
+    color: var(--default-color);
+    font-weight: 600;
+  }
+  
+  .hero .btn-watch-video i {
+    color: var(--accent-color);
+    font-size: 32px;
+    transition: 0.3s;
+    line-height: 0;
+    margin-right: 8px;
+  }
+  
+  .hero .btn-watch-video:hover {
+    color: var(--accent-color);
+  }
+  
+  .hero .btn-watch-video:hover i {
+    color: color-mix(in srgb, var(--accent-color), transparent 15%);
+  }
+  
+  .hero .animated {
+    animation: up-down 2s ease-in-out infinite alternate-reverse both;
+  }
+  
+  @media (max-width: 640px) {
+    .hero h1 {
+      font-size: 28px;
+      line-height: 36px;
+    }
+  
+    .hero p {
+      font-size: 18px;
+      line-height: 24px;
+      margin-bottom: 30px;
+    }
+  
+    .hero .btn-get-started,
+    .hero .btn-watch-video {
+      font-size: 13px;
+    }
+  }
+  
+  @keyframes up-down {
+    0% {
+      transform: translateY(10px);
+    }
+  
+    100% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .navbar-brand{
+    color: #6466f1;
+  }
+
+.industries-we-serve-box.card.card-body.card-hover {
+ 
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.industries-we-serve-box.card.card-body.card-hover a{ text-decoration: none;}
+
+.industries-we-serve-box:hover {
+    border-color: #6466f1;
+    border-bottom: 5px solid #6466f1;
+    border-left: 0px;
+    border-top: 0px;
+    border-right: 0px;
+    box-shadow: 2px 2px 8px 3px #00000059;
+}
+
+.navbar-brand:hover, .navbar-brand:focus {
+    color: #6466f1;
+}
